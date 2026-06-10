@@ -1,0 +1,46 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+header{
+  display: flex;
+  align-items: center;
+  align-content: space-around;
+  background-color: #9A0000;
+  padding: 20px 0px;
+}
+header img{
+  width: 170px;
+  height: 42.85px;
+  padding: 0px 850px 0px 30px;
+}
+main{
+  background-color: #eeeeee;
+  padding: 20px;
+}
+.banner{
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  align-content: space-around;
+  padding: 30px;
+  margin: 20px 0px 20px 0px;
+}
+.banner img{
+  margin: 0px 50px 0px 150px;
+  width: 250px;
+  height: 166.6px;
+}
+.text-banner{
+  margin: 0px 150px 0px 50px;
+  text-align: left;
+}
+.text-banner h2{
+  font-size: 30px;
+}
+.text-banner span{
+  color: #9A0000;
+  font-weight: bold;
+  font-size: 30px;
+}
