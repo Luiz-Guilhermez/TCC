@@ -44,3 +44,60 @@ main{
   font-weight: bold;
   font-size: 30px;
 }
+.botoes{
+  text-align: left;
+  margin: 40px 0px 40px 0px;
+}
+.botoes button{
+  background-color: #FFFFFF;
+  border-radius: 15px;
+  margin: 0px 2px 0px 2px;
+  padding: 10px;
+  border: none;
+}
+.feed{
+  text-align: left;
+  margin: 0px 0px 0px 5px;
+}
+.entrada-feed{
+  margin: 40px 0px 40px 0px;
+}
+.entrada-feed h2{
+  font-size: 30px;
+  font-weight: 500;
+}
+.my-posts{
+  text-align: left;
+  margin: 0px 0px 0px 5px;
+}
+.entrada-my-posts{
+  margin: 40px 0px 40px 0px;
+}
+.entrada-my-posts h2{
+  font-size: 30px;
+  font-weight: 500;
+}
+.postar{
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  margin: auto;
+  width: 700px;
+  padding: 30px;
+}
+.postar input{
+  background-color: #eeeeee;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 600px;
+}
+.postar button{
+  background-color: #9A0000;
+  color: white;
+  font-size: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-left: 10px;
+}
